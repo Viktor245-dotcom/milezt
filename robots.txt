@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mileztech.com.ng/sitemap.xml
